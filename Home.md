@@ -1,11 +1,15 @@
 
 Welcome to the RED-with-In-and-Out-RIO-queue-discipline wiki!
 
-# Project Overview
-**Project**: Implementation of RIO in ns3
-**Students**: Varsha D, Matthew George  Kallarackal, Anjan Kumar.
+## Project Overview
+1**Project** : Implementation of RIO in ns3
 
-# Overview of RED with In and Out
+2**Students** : Varsha D, Matthew George  Kallarackal, Anjan Kumar.
 
-RED with In and Out or simply "RIO" is an active queue management technique in which packets are categorized into In or Out packets and two RED algorithms are run each type of the packet with different set of parameters. The parameters are set in such a way that in times of congestion Out packets are favored over In packets for dropping. A Differentiated Services Code Point (DSCP) is used to categorize packets as In or Out. 
+3**Mentors** : Mohit P Tahiliani
+
+4**Project Code** :
+## Overview of RED with In and Out
+
+RED with In and Out or simply "RIO" is an active queue management technique in which packets are categorized into In or Out packets and two RED algorithms are run each type of the packet with different set of parameters. The parameters are set in such a way that in times of congestion Out packets are favored over In packets for dropping. A Differentiated Services Code Point (DSCP) is used to whether a packet as In or Out. 
 
