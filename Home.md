@@ -44,6 +44,9 @@ RED with In and Out or simply "RIO" is an active queue management technique in w
 
  Added rio-queue-disc.cc   
 
+ variables that are specific to RIO are added in the header file.
+
+  
 
 
 
