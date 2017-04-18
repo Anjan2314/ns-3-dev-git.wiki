@@ -19,18 +19,18 @@ RED with In and Out or simply "RIO" is an active queue management technique in w
 
 ## Weekly Progress
 
-### Week 1
+### Week 1 (27th February to 5th March)
 
  Went through the Internet draft  "An Approach to Service Allocation in the Internet"([pdf](https://tools.ietf.org/html/draft-clark-diff-svc-alloc-00
 )) and made a document summarizing it.
 
-### Week 2
+### Week 2 (6th March to 12th March)
 
  Installed ns2.
  
  Went through the ns-2 Implementation of RED
  
-### Week 3 
+### Week 3 (13th March to 19th March)
  Read the paper "Explicit Allocation of Best-Effort Packet Delivery Service" by D. Clark, the author of the Internet Draft
  
  Made a document from the above paper specific to the RIO algorithm including the pseudo code and shared with the mentor
@@ -39,7 +39,7 @@ RED with In and Out or simply "RIO" is an active queue management technique in w
  
  Went through the implementation of RIO in ns2
 
-### Week 4 20th March to 26th March
+### Week 4 (20th March to 26th March)
  
  Went through the ns-3 implementation of RED
 
@@ -49,13 +49,22 @@ RED with In and Out or simply "RIO" is an active queue management technique in w
 
  variables that are specific to RIO are added in the header file.
 
-### Week 5 27th March to 2nd April
+### Week 5 (27th March to 2nd April)
 
-### Week 6 3rd April to 9th April
 
-### Week 7 10 April to 16th April
 
-  
+### Week 6 (3rd April to 9th April)
+
+### Week 7 (10 April to 16th April)
+
+met mentors to prepare plan to implement InOrout method.
+
+Mentors suggested to implement InorOut method using DSCP field instead of moving avg method suggested in the paper.
+
+Implemented In or Out method.
+
+
+
 
 
 
