@@ -15,5 +15,11 @@ Welcome to the RED-with-In-and-Out-RIO-queue-discipline wiki!
 6.**About Us** : All three are pursuing B.Tech in Computer Science from National Institute of Technology Karnataka, Surathkal, India.
 ## Overview of RED with In and Out
 
-RED with In and Out or simply "RIO" is an active queue management technique in which packets are categorized into In or Out packets and two RED algorithms are run each type of the packet with different set of parameters. The parameters are set in such a way that in times of congestion Out packets are favored over In packets for dropping. A Differentiated Services Code Point (DSCP) is used to whether a packet as In or Out. 
+RED with In and Out or simply "RIO" is an active queue management technique in which packets are categorized into In or Out packets and two different RED algorithms are run on each type of the packet with different set of parameters. The parameters are set in such a way that in times of congestion Out packets are favored over In packets for dropping. A Differentiated Services Code Point (DSCP) is used to decide whether a packet as In or Out. 
 
+## Weekly Progress
+
+### Week 1
+
+went through the Internet draft  an Approach to Service Allocation in the Internet([pdf](https://tools.ietf.org/html/draft-clark-diff-svc-alloc-00
+))
