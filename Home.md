@@ -27,18 +27,24 @@ RED with In and Out or simply "RIO" is an active queue management technique in w
   Went through the implementation of RIO in ns2
 
   Went through QueueDisc and RedQueueDisc classes of ns3
- 
- Installed Development version if ns2.
 
- Installed Development version if Ns3 using bake.
+### Week 2
+
+ Installed Development version of ns2.
+
+ Installed Development version of ns3 using bake.
  
  Read the paper "Explicit Allocation of Best-Effort Packet Delivery Service" by D. Clark, the author of the Internet Draft
  
  Made a document from the above paper specific to the RIO algorithm including the pseudo code and shared with the mentor.
- 
+
+### Week 3
+
  Added header file rio-queue-disc.h
 
  Added rio-queue-disc.cc   
+
+
 
 
 
