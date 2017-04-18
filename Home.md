@@ -21,10 +21,10 @@ RED with In and Out or simply "RIO" is an active queue management technique in w
 
 ### Week 1
 
-*went through the Internet draft  "An Approach to Service Allocation in the Internet"([pdf](https://tools.ietf.org/html/draft-clark-diff-svc-alloc-00
++went through the Internet draft  "An Approach to Service Allocation in the Internet"([pdf](https://tools.ietf.org/html/draft-clark-diff-svc-alloc-00
 )) and made a document summarizing it.
 
-*went through the implementation of RIO in ns2
++went through the implementation of RIO in ns2
 
 ### Week 2
 
